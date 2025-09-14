@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.menubar{
+    height:100px;
+    background-color: #f3d2c1;
+}
+.logo{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-right:10px;
+}
+#logo{
+    display:flex;
+    align-items: center;
+   
+}
+.navbar{
+    display: flex;
+    align-items: center;
+}
+.logoflex{
+    display: flex;
+    justify-content: space-between;
+}
+.nav{
+    margin-right: 30px;
+}
+.heads{
+    background-color: #8c7851;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.headparaone{
+    margin-top: 20px;
+    padding-left: 10px;
+    font-size: 50px;
+    font-weight: 900;
+}
+.headparasec{
+    margin-top: 30px;
+    padding-left: 10px;
+    font-size: 20px;
+    font-weight: 200;
+}
+.headimg{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 1px solid grey;
+    margin:10px 10px 10px 0;
+}
+.menu{
+    font-size: 30px;
+    font-weight: 600;
+    color:cadetblue;
+    margin-top: 10px;
+    margin: 10px;
+}
+.card-section{
+    background-color:#eaddcf ;
+}
+.card-container{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.card{
+    width: 300px;
+    height: 310px;
+    background-color: bisque;
+    border-radius: 15px;
+    border: 2px solid gray;
+}
+.coffee-img{
+    width:250px;
+    display: block;
+    margin: 20px auto;
+}
+.price{
+    font-weight: 600;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin:0 20px;
+}
+.order-btn{
+    padding: 5px;
+    margin: 5px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #8c7851;
+    color: white;
+}
+.quancolr{
+    color:brown ;
+}
+.quantity{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background-color:#8c7851;
+    color: black;
+}
+.order-now{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.footer{
+    background-color:#f3d2c1 ;
+    height: 200px;
+}
+.comment{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 10px;
+    padding: 10px;
+    color:cadetblue ;
+}
+.footer-card{
+  background-color: darkgrey;
+  margin: 10px;
+  padding: 10px;
+  font-size: 20px;
+  border: 2px solid gray;
+  border-radius: 20px;
+}
+.footer-flex{
+    display: flex;
+    flex-direction: row;
+}
